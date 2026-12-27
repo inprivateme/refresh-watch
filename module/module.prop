@@ -1,0 +1,6 @@
+id=refresh_watch
+name=刷新率掉落提醒 (120Hz)
+version=v2.2
+versionCode=13
+author=WorkBuddy
+description=检测实际刷新率掉到60Hz时弹通知，仅检测帧率掉60弹通知并改回120(peak120+min60)；App限帧不误报(看peak)；日志记录触发App名；5秒无操作自动改回，可选维持60或忽略；低电量不打扰。Xperia 1 IV / 1 V 通用。
